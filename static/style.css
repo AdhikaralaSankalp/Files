@@ -1,0 +1,106 @@
+﻿body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #74ebd5, #9face6);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #222;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+    width: 70%;
+    max-width: 900px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    width: 70%;
+    padding: 12px;
+    border: 2px solid #aaa;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 12px 18px;
+    margin-left: 10px;
+    border: none;
+    background: #6a11cb;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #2575fc;
+}
+
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    background: #f7f7f7;
+    text-align: left;
+    font-size: 18px;
+    position: relative;
+}
+
+.result-box strong {
+    font-size: 20px;
+    color: #444;
+}
+
+.speaker {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    cursor: pointer;
+    font-size: 20px;
+    color: #6a11cb;
+    transition: 0.3s;
+}
+
+.speaker:hover {
+    color: #2575fc;
+}
+
+.audio-btn {
+    margin-top: 10px;
+    padding: 8px 14px;
+    background: #4ecdc4;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.audio-btn:hover {
+    background: #38ada9;
+}
+
+/* Colors by word type */
+.noun { border-left: 5px solid #ff6b6b; }
+.verb { border-left: 5px solid #4ecdc4; }
+.adjective { border-left: 5px solid #feca57; }
+.adverb { border-left: 5px solid #5f27cd; }
